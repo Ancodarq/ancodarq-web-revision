@@ -1534,7 +1534,7 @@ function renderProjectsGallery() {
       class="project-filter py-1 transition-colors duration-150 ${
         activeFilter === c
           ? "text-black font-normal"
-          : "text-neutral-600 hover:text-black"
+          : "text-neutral-700 hover:text-black"
       }"
     >
       <span>${c}</span>
