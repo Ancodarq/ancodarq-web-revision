@@ -446,7 +446,6 @@ const HERO_IMAGE_POSITIONS = {
 
 function initHero() {
   let img = document.getElementById("hero-img");
-  const pauseButton = document.getElementById("hero-pause");
 
   if (!img || HERO_IMAGES.length === 0) return;
 
@@ -463,30 +462,10 @@ function initHero() {
   showHeroImage(0);
 
   const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
-  let paused = motionPreference.matches;
-
-  function updatePauseButton() {
-    if (pauseButton) pauseButton.textContent = paused ? "Reanudar carrusel" : "Pausar carrusel";
-  }
-
-  if (pauseButton) {
-    updatePauseButton();
-    pauseButton.hidden = false;
-    pauseButton.addEventListener("click", () => {
-      paused = !paused;
-      updatePauseButton();
-    });
-  }
-
-  motionPreference.addEventListener("change", event => {
-    paused = event.matches;
-    updatePauseButton();
-  });
-
   let transitioning = false;
 
   setInterval(async () => {
-    if (paused || transitioning || document.hidden) return;
+    if (motionPreference.matches || transitioning || document.hidden) return;
     transitioning = true;
     const nextIndex = (currentHeroIdx + 1) % HERO_IMAGES.length;
     const path = HERO_IMAGES[nextIndex];
@@ -499,7 +478,7 @@ function initHero() {
     try {
       // No tocar la foto visible ni su encuadre mientras carga la siguiente.
       await next.decode();
-      if (paused || document.hidden) return;
+      if (motionPreference.matches || document.hidden) return;
       next.style.opacity = "0";
       img.parentElement.append(next);
       await next.animate([{ opacity: 0 }, { opacity: 1 }], {

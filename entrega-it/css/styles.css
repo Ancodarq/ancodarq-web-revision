@@ -1369,19 +1369,3 @@ body main p {
   text-align-last: start;
   hyphens: auto;
 }
-/* Control de reproducción de la portada */
-.home-hero .hero-pause {
-  position: absolute;
-  right: max(1rem, calc((100% - 90rem) / 2));
-  bottom: 1rem;
-  padding: 0.5rem 0.75rem;
-  background: #fff;
-  color: #262626;
-  font-size: 0.75rem;
-}
-
-.hero-pause:focus-visible {
-  outline: 2px solid #fff;
-  outline-offset: 3px;
-  box-shadow: 0 0 0 3px #262626;
-}
