@@ -1156,7 +1156,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     name: "REFORMA LICEO EUROPEO LA MORALEJA",
     category: "OBRAS VARIAS",
     location: "La Moraleja, Madrid",
-    coverImage: "assets/proyectos/reforma-liceo-europeo-la-moraleja/00-portada-web.webp",
     gallery: [
       "assets/proyectos/reforma-liceo-europeo-la-moraleja/01.jpeg",
       "assets/proyectos/reforma-liceo-europeo-la-moraleja/02.jpeg"
