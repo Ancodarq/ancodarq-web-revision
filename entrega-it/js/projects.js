@@ -294,7 +294,13 @@ const PROJECTS_DATA = [
     hideStudio: true,
     gallery: [
       "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-01.webp",
-      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-02.webp"
+      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-02.webp",
+      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-03.jpeg",
+      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-04.jpeg",
+      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-05.jpeg",
+      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-06.jpeg",
+      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-07.png",
+      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-08.jpeg"
     ]
   },
 
@@ -1041,12 +1047,17 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Madrid",
     coverImage: "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/00-portada-web.webp",
     gallery: [
-      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/img-3975.jpg",
-      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/img-4192.jpg",
-      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/img-4195.jpg",
-      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/img-4197.jpg",
-      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/img-4371.jpg",
-      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/img-4644.jpg"
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/01.jpg",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/02.jpg",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/03.jpg",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/04.jpg",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/05.jpg",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/06.jpg",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/07.JPG",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/08.JPG",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/09.JPG",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/10.JPG",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/11.JPG"
     ]
   },
   {
@@ -1117,8 +1128,18 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     slug: "reforma-vivienda-aravaca",
     name: "REFORMA VIVIENDA ARAVACA",
     category: "REFORMAS",
-    photosFolder: "assets/proyectos/reforma-vivienda-aravaca",
-    pendingPhotos: true
+    coverImage: "assets/proyectos/reforma-vivienda-aravaca/00_PORTADA.JPG",
+    gallery: [
+      "assets/proyectos/reforma-vivienda-aravaca/01.JPG",
+      "assets/proyectos/reforma-vivienda-aravaca/02.JPG",
+      "assets/proyectos/reforma-vivienda-aravaca/03.JPG",
+      "assets/proyectos/reforma-vivienda-aravaca/04.JPG",
+      "assets/proyectos/reforma-vivienda-aravaca/05.JPG",
+      "assets/proyectos/reforma-vivienda-aravaca/06.JPG",
+      "assets/proyectos/reforma-vivienda-aravaca/07.JPG",
+      "assets/proyectos/reforma-vivienda-aravaca/08.JPG",
+      "assets/proyectos/reforma-vivienda-aravaca/09.JPG"
+    ]
   },
   {
     slug: "vivienda-unifamiliar-pozuelo",
