@@ -1140,6 +1140,19 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     ]
   },
   {
+    slug: "obra-civil-edificio-pozuelo",
+    name: "OBRA CIVIL EDIFICIO POZUELO",
+    category: "OBRAS VARIAS",
+    location: "Pozuelo de Alarcón, Madrid",
+    coverImage: "assets/proyectos/obra-civil-edificio-pozuelo/00_PORTADA.jpg",
+    gallery: [
+      "assets/proyectos/obra-civil-edificio-pozuelo/01.jpg",
+      "assets/proyectos/obra-civil-edificio-pozuelo/02.jpg",
+      "assets/proyectos/obra-civil-edificio-pozuelo/03.jpg",
+      "assets/proyectos/obra-civil-edificio-pozuelo/04.jpg"
+    ]
+  },
+  {
     slug: "quirofanos-leon",
     name: "QUIRÓFANOS LEÓN",
     category: "OBRAS VARIAS",
@@ -1156,9 +1169,15 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     name: "REFORMA LICEO EUROPEO LA MORALEJA",
     category: "OBRAS VARIAS",
     location: "La Moraleja, Madrid",
+    coverImage: "assets/proyectos/reforma-liceo-europeo-la-moraleja/00_PORTADA.jpg",
     gallery: [
       "assets/proyectos/reforma-liceo-europeo-la-moraleja/01.jpeg",
-      "assets/proyectos/reforma-liceo-europeo-la-moraleja/02.jpeg"
+      "assets/proyectos/reforma-liceo-europeo-la-moraleja/02.jpeg",
+      "assets/proyectos/reforma-liceo-europeo-la-moraleja/03.jpeg",
+      "assets/proyectos/reforma-liceo-europeo-la-moraleja/04.jpeg",
+      "assets/proyectos/reforma-liceo-europeo-la-moraleja/05.jpeg",
+      "assets/proyectos/reforma-liceo-europeo-la-moraleja/06.jpeg",
+      "assets/proyectos/reforma-liceo-europeo-la-moraleja/07.jpeg"
     ]
   },
   {
@@ -1170,7 +1189,10 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     gallery: [
       "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/01.jpg",
       "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/02.jpg",
-      "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/03.jpg"
+      "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/03.jpg",
+      "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/04.JPG",
+      "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/05.JPG",
+      "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/06.JPG"
     ]
   },
   {
@@ -1212,9 +1234,28 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     name: "EJECUCIÓN CUATRO VIVIENDAS EN ARAVACA",
     category: "OBRAS EN EJECUCIÓN",
     location: "Aravaca, Madrid",
-    coverImage: "assets/proyectos/en-ejecucion-ejecucion-cuatro-viviendas-en-aravaca/whatsapp-image-2026-11-30-at-14-58-08-web.webp",
+    coverImage: "assets/proyectos/en-ejecucion-ejecucion-cuatro-viviendas-en-aravaca/00_PORTADA.webp",
     gallery: [
-      "assets/proyectos/en-ejecucion-ejecucion-cuatro-viviendas-en-aravaca/whatsapp-image-2026-11-19-at-07-58-26-4.jpeg"
+      "assets/proyectos/en-ejecucion-ejecucion-cuatro-viviendas-en-aravaca/01.jpeg",
+      "assets/proyectos/en-ejecucion-ejecucion-cuatro-viviendas-en-aravaca/02.jpeg",
+      "assets/proyectos/en-ejecucion-ejecucion-cuatro-viviendas-en-aravaca/03.jpeg",
+      "assets/proyectos/en-ejecucion-ejecucion-cuatro-viviendas-en-aravaca/04.jpeg",
+      "assets/proyectos/en-ejecucion-ejecucion-cuatro-viviendas-en-aravaca/05.jpeg"
+    ]
+  },
+  {
+    slug: "en-ejecucion-centros-de-transformacion",
+    name: "CENTROS DE TRANSFORMACIÓN",
+    category: "OBRAS EN EJECUCIÓN",
+    location: "MADRID",
+    coverImage: "assets/proyectos/en-ejecucion-centros-de-transformacion/00_PORTADA.jpeg",
+    gallery: [
+      "assets/proyectos/en-ejecucion-centros-de-transformacion/01.jpg",
+      "assets/proyectos/en-ejecucion-centros-de-transformacion/02.jpg",
+      "assets/proyectos/en-ejecucion-centros-de-transformacion/03.jpg",
+      "assets/proyectos/en-ejecucion-centros-de-transformacion/04.jpg",
+      "assets/proyectos/en-ejecucion-centros-de-transformacion/05.jpg",
+      "assets/proyectos/en-ejecucion-centros-de-transformacion/06.jpeg"
     ]
   },
   {
