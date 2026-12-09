@@ -1170,7 +1170,9 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/obra-civil-edificio-pozuelo/01.jpg",
       "assets/proyectos/obra-civil-edificio-pozuelo/02.jpg",
       "assets/proyectos/obra-civil-edificio-pozuelo/03.jpg",
-      "assets/proyectos/obra-civil-edificio-pozuelo/04.jpg"
+      "assets/proyectos/obra-civil-edificio-pozuelo/04.jpg",
+      "assets/proyectos/obra-civil-edificio-pozuelo/05.jpeg",
+      "assets/proyectos/obra-civil-edificio-pozuelo/06.jpeg"
     ]
   },
   {
@@ -1182,7 +1184,13 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     gallery: [
       "assets/proyectos/quirofanos-leon/01.jpeg",
       "assets/proyectos/quirofanos-leon/02.jpeg",
-      "assets/proyectos/quirofanos-leon/03.jpeg"
+      "assets/proyectos/quirofanos-leon/03.jpeg",
+      "assets/proyectos/quirofanos-leon/04.JPG",
+      "assets/proyectos/quirofanos-leon/05.JPG",
+      "assets/proyectos/quirofanos-leon/06.jpeg",
+      "assets/proyectos/quirofanos-leon/07.JPG",
+      "assets/proyectos/quirofanos-leon/08.jpeg",
+      "assets/proyectos/quirofanos-leon/09.JPG"
     ]
   },
   {
@@ -1193,6 +1201,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     coverImage: "assets/proyectos/reforma-liceo-europeo-la-moraleja/00_PORTADA.jpg",
     gallery: [
       "assets/proyectos/reforma-liceo-europeo-la-moraleja/01.jpeg",
+      "assets/proyectos/reforma-liceo-europeo-la-moraleja/01_00.jpeg",
       "assets/proyectos/reforma-liceo-europeo-la-moraleja/02.jpeg",
       "assets/proyectos/reforma-liceo-europeo-la-moraleja/03.jpeg",
       "assets/proyectos/reforma-liceo-europeo-la-moraleja/04.jpeg",
