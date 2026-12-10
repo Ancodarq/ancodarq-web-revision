@@ -186,6 +186,10 @@ html {
   padding-block: 24px 12px;
 }
 
+.site-footer > .site-container {
+  container: site-footer / inline-size;
+}
+
 .site-footer-main {
   gap: 20px 40px;
   margin-bottom: 20px;
@@ -205,6 +209,76 @@ html {
   height: 26px;
   padding: 2.75px;
   box-sizing: border-box;
+}
+
+/* Tres columnas iguales de 333 px y dos separaciones de 40 px. */
+@container site-footer (width < 1081px) {
+  .site-footer-main {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    row-gap: 14px;
+    margin-bottom: 16px;
+    text-align: center;
+  }
+
+  .site-footer-main > :first-child {
+    gap: 12px;
+  }
+
+  .site-footer-main > :first-child > img {
+    align-self: center;
+  }
+
+  .site-footer-main > :last-child {
+    align-items: center;
+    max-width: 100%;
+    padding-top: 0;
+    text-align: center;
+  }
+
+  .site-footer-email {
+    justify-content: center;
+    margin-top: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .site-footer-main > :last-child > div:has(> a[href^="tel:"]) {
+    justify-content: center;
+    column-gap: 16px;
+    margin-top: 0;
+  }
+
+  .site-footer-main a[href^="tel:"] {
+    justify-content: center;
+    white-space: nowrap;
+  }
+
+  .site-footer-socials {
+    justify-content: center;
+    gap: 12px;
+    margin-top: 0;
+  }
+
+  .site-footer-socials a {
+    justify-content: center;
+  }
+
+  .site-footer-main + div {
+    flex-direction: column;
+    gap: 6px;
+    text-align: center;
+  }
+
+  .site-footer-main + div > :last-child {
+    margin-top: 0;
+    white-space: normal;
+  }
+
+  .site-footer-main + div a {
+    display: inline-block;
+    max-width: 100%;
+  }
 }
 
 /* Un margen adicional sutil, limitado a la fotografía de portada. */
@@ -369,7 +443,6 @@ main h1, main h2, .project-adjacent-nav a {
 
   .site-footer-main {
     column-gap: 32px;
-    margin-bottom: 24px;
   }
 
   form input:not([type="checkbox"]), form textarea {
