@@ -610,24 +610,17 @@ body .section-label {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
+  gap: 8px 20px;
+  text-align: left;
   border-top: 1px solid #dedede;
 }
 
 .about-page .about-page-certifications {
-  gap: 8px 24px;
   padding-top: 12px;
 }
 
 .about-document-links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 4px 24px;
-  max-width: 100%;
-  margin-inline-start: auto;
-  text-align: right;
+  display: contents;
 }
 
 .about-document-links a {
@@ -636,7 +629,6 @@ body .section-label {
 }
 
 #home-about .about-certifications {
-  gap: 20px;
   margin-top: 28px;
   padding-top: 20px;
 }
@@ -705,10 +697,7 @@ body .section-label {
   .about-page .about-page-certifications,
   #home-about .about-certifications {
     gap: 8px;
-  }
-
-  :is(#home-about, .about-page) .about-document-links {
-    display: contents;
+    justify-content: space-between;
   }
 
   :is(#home-about .about-layout, .about-page .about-page-layout) {
@@ -718,15 +707,6 @@ body .section-label {
 
   :is(#home-about .about-photo, .about-page .about-page-photo) {
     aspect-ratio: auto;
-  }
-
-  :is(#home-about .about-certifications, .about-page .about-page-certifications) {
-    flex-wrap: nowrap;
-    white-space: nowrap;
-  }
-
-  :is(#home-about, .about-page) .about-document-links a {
-    max-width: none;
   }
 
   .about-page .about-page-certifications {
@@ -741,12 +721,6 @@ body .section-label {
 @media (max-width: 1023px) {
   #home-about .about-copy {
     font-size: 16px;
-  }
-}
-
-@media (max-width: 479px) {
-  #home-about .about-certifications {
-    gap: 16px;
   }
 }
 
