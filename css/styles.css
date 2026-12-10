@@ -227,6 +227,12 @@ html {
   }
 }
 
+@media (max-width: 1100px) and (any-pointer: coarse) {
+  .home-hero > .site-container {
+    touch-action: pan-y pinch-zoom;
+  }
+}
+
 .site-gutters {
   padding-inline: var(--site-gutter);
 }

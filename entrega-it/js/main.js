@@ -462,32 +462,57 @@ function initHero() {
   showHeroImage(0);
 
   const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const touchLayout = window.matchMedia("(max-width: 1100px) and (any-pointer: coarse)");
+  const frame = img.parentElement;
   let transitioning = false;
+  let gesture;
+  let pendingDirection = 0;
+  let autoplay;
 
-  setInterval(async () => {
-    if (motionPreference.matches || transitioning || document.hidden) return;
+  async function changeHeroImage(direction, manual = false) {
+    if (document.hidden || (!manual && motionPreference.matches)) return;
+    if (transitioning) {
+      if (manual) pendingDirection = direction;
+      return;
+    }
+
     transitioning = true;
-    const nextIndex = (currentHeroIdx + 1) % HERO_IMAGES.length;
+    const mobile = touchLayout.matches;
+    const nextIndex = (currentHeroIdx + direction + HERO_IMAGES.length) % HERO_IMAGES.length;
     const path = HERO_IMAGES[nextIndex];
     const next = img.cloneNode(false);
     next.removeAttribute("id");
     next.setAttribute("aria-hidden", "true");
     next.style.objectPosition = HERO_IMAGE_POSITIONS[path.split("/").pop()] || "center center";
-    setHeroSource(next, path);
-
     try {
       // No tocar la foto visible ni su encuadre mientras carga la siguiente.
-      await next.decode();
-      if (motionPreference.matches || document.hidden) return;
-      next.style.opacity = "0";
-      img.parentElement.append(next);
-      await next.animate([{ opacity: 0 }, { opacity: 1 }], {
-        duration: 400,
-        easing: "ease-in-out",
-        fill: "forwards"
-      }).finished;
-      next.style.opacity = "1";
-      next.getAnimations().forEach(animation => animation.cancel());
+      if (mobile) {
+        next.removeAttribute("srcset");
+        next.removeAttribute("src");
+        await new Promise((resolve, reject) => {
+          next.onload = resolve;
+          next.onerror = reject;
+          setHeroSource(next, path);
+        });
+      } else {
+        setHeroSource(next, path);
+        await next.decode();
+      }
+
+      if (document.hidden || (!manual && motionPreference.matches)) return;
+      const animate = !motionPreference.matches;
+      next.style.opacity = animate ? "0" : "1";
+      frame.append(next);
+      if (animate) {
+        const fade = next.animate([{ opacity: 0 }, { opacity: 1 }], {
+          duration: 400,
+          easing: "ease-in-out",
+          fill: "forwards"
+        });
+        await fade.finished;
+        next.style.opacity = "1";
+        fade.cancel();
+      }
       img.remove();
       next.id = "hero-img";
       next.removeAttribute("aria-hidden");
@@ -499,8 +524,56 @@ function initHero() {
       next.remove();
     } finally {
       transitioning = false;
+      if (pendingDirection && touchLayout.matches) {
+        const direction = pendingDirection;
+        pendingDirection = 0;
+        changeHeroImage(direction, true);
+      } else {
+        pendingDirection = 0;
+      }
     }
-  }, 2500);
+  }
+
+  function startAutoplay() {
+    clearInterval(autoplay);
+    autoplay = setInterval(() => {
+      if (!gesture) changeHeroImage(1);
+    }, 2500);
+  }
+
+  frame.addEventListener("pointerdown", event => {
+    if (!touchLayout.matches || event.pointerType !== "touch") return;
+    gesture = event.isPrimary
+      ? { id: event.pointerId, x: event.clientX, y: event.clientY, axis: null }
+      : null;
+  });
+
+  frame.addEventListener("pointermove", event => {
+    if (gesture?.id !== event.pointerId || gesture.axis) return;
+    const x = Math.abs(event.clientX - gesture.x);
+    const y = Math.abs(event.clientY - gesture.y);
+    if (Math.max(x, y) >= 10) gesture.axis = x > y * 1.25 ? "x" : "y";
+  });
+
+  frame.addEventListener("pointerup", event => {
+    if (gesture?.id !== event.pointerId) return;
+    const { x, y, axis } = gesture;
+    gesture = null;
+    const dx = event.clientX - x;
+    const dy = event.clientY - y;
+    if (!touchLayout.matches || axis === "y" || Math.abs(dx) < 40 ||
+        Math.abs(dx) <= Math.abs(dy) * 1.25) return;
+    startAutoplay();
+    changeHeroImage(dx < 0 ? 1 : -1, true);
+  });
+
+  function cancelGesture(event) {
+    if (gesture?.id === event.pointerId) gesture = null;
+  }
+
+  frame.addEventListener("pointercancel", cancelGesture);
+  frame.addEventListener("lostpointercapture", cancelGesture);
+  startAutoplay();
 }
 
 
