@@ -1499,7 +1499,7 @@ async function findProjectCover(project, files) {
 function projectCardImage(project, cover) {
   const imageFit = project.uncroppedCardImage
     ? "object-contain"
-    : "object-cover transition-transform duration-500 group-hover:scale-[1.015]";
+    : "object-cover transition-transform duration-500";
   const srcset = photoSrcset(cover);
   return `
         <img
@@ -1527,7 +1527,7 @@ function projectCard(project, filter) {
       href="${projectDetailUrl(project, filter, filter ? project.slug : undefined)}"
       ${filter ? `id="proyecto-${project.slug}"` : ""}
       data-project-slug="${project.slug}"
-      class="project-link group block"
+      class="project-link block"
     >
 <div class="relative w-full aspect-[16/10] bg-neutral-100 overflow-hidden">
 
@@ -1540,13 +1540,13 @@ function projectCard(project, filter) {
 
         <!-- CAPA OSCURA -->
         <div
-          class="project-shade absolute inset-0 bg-black/0 group-hover:bg-black/55 transition-colors duration-300"
+          class="project-shade absolute inset-0 bg-black/0 transition-colors duration-300"
         ></div>
 
         <!-- NOMBRE DEL PROYECTO -->
         <div
           class="project-caption absolute inset-0 flex items-center justify-center
-                 opacity-0 group-hover:opacity-100
+                 opacity-0
                  transition-opacity duration-300
                  px-6 text-center"
         >
@@ -1562,6 +1562,99 @@ function projectCard(project, filter) {
 
     </a>
   `;
+}
+
+function initProjectCardPreviews() {
+  const selector = ":is(#proyectos-gallery-grid, #home-projects-preview) .project-link";
+  if (!document.querySelector("#proyectos-gallery-grid, #home-projects-preview")) return;
+
+  const root = document.documentElement;
+  let activeCard = null;
+  let touch = null;
+
+  function clearPreview() {
+    activeCard?.classList.remove("is-touch-preview");
+    activeCard = null;
+  }
+
+  function useMouse(event) {
+    if (event.pointerType !== "mouse" || !root.classList.contains("project-touch-input")) return;
+    root.classList.remove("project-touch-input");
+    clearPreview();
+    touch = null;
+  }
+
+  document.addEventListener("pointerdown", event => {
+    if (event.pointerType !== "touch") {
+      useMouse(event);
+      touch = null;
+      return;
+    }
+
+    root.classList.add("project-touch-input");
+    if (!event.isPrimary) {
+      if (touch) touch.moved = true;
+      return;
+    }
+
+    touch = {
+      id: event.pointerId,
+      card: event.target.closest(selector),
+      x: event.clientX,
+      y: event.clientY,
+      moved: false,
+      ended: false
+    };
+  }, { passive: true });
+
+  function trackMovement(event) {
+    if (touch?.id !== event.pointerId) return;
+    if (Math.hypot(event.clientX - touch.x, event.clientY - touch.y) > 10) touch.moved = true;
+  }
+
+  document.addEventListener("pointermove", event => {
+    useMouse(event);
+    trackMovement(event);
+  }, { passive: true });
+
+  document.addEventListener("pointerup", event => {
+    if (touch?.id !== event.pointerId) return;
+    trackMovement(event);
+    touch.ended = true;
+  }, { passive: true });
+
+  document.addEventListener("pointercancel", event => {
+    if (touch?.id === event.pointerId) touch.moved = true;
+  }, { passive: true });
+
+  document.addEventListener("click", event => {
+    const card = event.target.closest(selector);
+    const touchClick = event.detail > 0 && (event.pointerType === "touch" || (!event.pointerType && touch));
+    const tap = touch;
+    touch = null;
+
+    if (!card || !touchClick) {
+      clearPreview();
+      return;
+    }
+
+    if (!tap?.ended || tap.moved || tap.card !== card) {
+      event.preventDefault();
+      return;
+    }
+
+    if (activeCard === card) return;
+
+    event.preventDefault();
+    clearPreview();
+    activeCard = card;
+    card.classList.add("is-touch-preview");
+  });
+
+  document.addEventListener("focusin", event => {
+    if (event.target.matches(`${selector}:focus-visible`)) clearPreview();
+  });
+  window.addEventListener("pageshow", clearPreview);
 }
 
 
@@ -2031,6 +2124,7 @@ document.addEventListener("DOMContentLoaded", () => {
   renderHomeProjects();
   renderProjectsGallery();
   renderProjectDetail();
+  initProjectCardPreviews();
 
   const originCard = document.getElementById(window.location.hash.slice(1));
   if (originCard?.matches("#proyectos-gallery-grid .project-link")) {

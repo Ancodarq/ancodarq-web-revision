@@ -895,13 +895,36 @@ body .corporate-page .projects-heading .corporate-title {
   object-position: center top;
 }
 
-:is(#proyectos-gallery-grid, #home-projects-preview) .project-link:hover .project-shade,
+:is(#proyectos-gallery-grid, #home-projects-preview) .project-link.is-touch-preview .project-shade,
 :is(#proyectos-gallery-grid, #home-projects-preview) .project-link:focus-visible .project-shade {
   background: rgb(0 0 0 / 65%);
 }
 
+:is(#proyectos-gallery-grid, #home-projects-preview) .project-link.is-touch-preview .project-caption,
 :is(#proyectos-gallery-grid, #home-projects-preview) .project-link:focus-visible .project-caption {
   opacity: 1;
+}
+
+@media (any-hover: hover) {
+  :root:not(.project-touch-input) :is(#proyectos-gallery-grid, #home-projects-preview) .project-link:hover .project-shade {
+    background: rgb(0 0 0 / 65%);
+  }
+
+  :root:not(.project-touch-input) :is(#proyectos-gallery-grid, #home-projects-preview) .project-link:hover .project-caption {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :is(#proyectos-gallery-grid, #home-projects-preview) .project-link.is-touch-preview img.object-cover {
+    transform: scale(1.015);
+  }
+}
+
+@media (any-hover: hover) and (prefers-reduced-motion: no-preference) {
+  :root:not(.project-touch-input) :is(#proyectos-gallery-grid, #home-projects-preview) .project-link:hover img.object-cover {
+    transform: scale(1.015);
+  }
 }
 
 :is(#proyectos-gallery-grid, #home-projects-preview) .project-caption span {
@@ -917,15 +940,9 @@ body .corporate-page .projects-heading .corporate-title {
   color: #525252;
 }
 
-@media (any-hover: none), (any-pointer: coarse) {
-  :is(#proyectos-gallery-grid, #home-projects-preview) .project-caption {
-    opacity: 1;
-    align-items: flex-end;
-    padding: 20px;
-  }
-
-  :is(#proyectos-gallery-grid, #home-projects-preview) .project-shade {
-    background: linear-gradient(transparent 25%, rgb(0 0 0 / 85%) 100%);
+@media (any-pointer: coarse) {
+  :is(#proyectos-gallery-grid, #home-projects-preview) .project-link {
+    touch-action: manipulation;
   }
 }
 
