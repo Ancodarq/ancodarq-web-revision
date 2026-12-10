@@ -72,10 +72,10 @@ const PROJECTS_DATA = [
       "assets/proyectos/vivienda-unifamiliar-los-alamos-de-bularas/02-03.webp",
       "assets/proyectos/vivienda-unifamiliar-los-alamos-de-bularas/02-04.webp",
       "assets/proyectos/vivienda-unifamiliar-los-alamos-de-bularas/02-05.webp",
-      "assets/proyectos/vivienda-unifamiliar-los-alamos-de-bularas/02-06.jpg",
+      "assets/proyectos/vivienda-unifamiliar-los-alamos-de-bularas/02-06.webp",
       "assets/proyectos/vivienda-unifamiliar-los-alamos-de-bularas/02-07.jpg",
       "assets/proyectos/vivienda-unifamiliar-los-alamos-de-bularas/02-08.jpg",
-      "assets/proyectos/vivienda-unifamiliar-los-alamos-de-bularas/02-09.jpg"
+      "assets/proyectos/vivienda-unifamiliar-los-alamos-de-bularas/02-09.webp"
     ]
   },
 
@@ -231,12 +231,12 @@ const PROJECTS_DATA = [
     coverImage: "assets/proyectos/oficinas-oesia-sevilla/33-01-web.webp",
     description: "",
     gallery: [
-      "assets/proyectos/oficinas-oesia-sevilla/33-02.jpg",
-      "assets/proyectos/oficinas-oesia-sevilla/33-03.jpg",
-      "assets/proyectos/oficinas-oesia-sevilla/33-04.jpg",
-      "assets/proyectos/oficinas-oesia-sevilla/33-05.jpg",
-      "assets/proyectos/oficinas-oesia-sevilla/33-06.jpg",
-      "assets/proyectos/oficinas-oesia-sevilla/33-07.jpg"
+      "assets/proyectos/oficinas-oesia-sevilla/33-02.webp",
+      "assets/proyectos/oficinas-oesia-sevilla/33-03.webp",
+      "assets/proyectos/oficinas-oesia-sevilla/33-04.webp",
+      "assets/proyectos/oficinas-oesia-sevilla/33-05.webp",
+      "assets/proyectos/oficinas-oesia-sevilla/33-06.webp",
+      "assets/proyectos/oficinas-oesia-sevilla/33-07.webp"
     ]
   },
 
@@ -251,8 +251,8 @@ const PROJECTS_DATA = [
     studioClient: "",
     hideStudio: true,
     gallery: [
-      "assets/proyectos/oficinas-torre-ombu/32-00portada.jpg",
-      "assets/proyectos/oficinas-torre-ombu/32-01.jpg",
+      "assets/proyectos/oficinas-torre-ombu/32-00portada.webp",
+      "assets/proyectos/oficinas-torre-ombu/32-01.webp",
       "assets/proyectos/oficinas-torre-ombu/32-02.webp",
       "assets/proyectos/oficinas-torre-ombu/32-04.webp",
       "assets/proyectos/oficinas-torre-ombu/32-05.webp",
@@ -295,12 +295,12 @@ const PROJECTS_DATA = [
     gallery: [
       "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-01.webp",
       "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-02.webp",
-      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-03.jpeg",
-      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-04.jpeg",
-      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-05.jpeg",
-      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-06.jpeg",
-      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-07.png",
-      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-08.jpeg"
+      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-03.webp",
+      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-04.webp",
+      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-05.webp",
+      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-06.webp",
+      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-07.webp",
+      "assets/proyectos/edificio-de-oficinas-y-laboratorios-ciudad-real/34-08.webp"
     ]
   },
 
@@ -473,11 +473,11 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/reforma-vivienda-retiro/41-12.webp",
       "assets/proyectos/reforma-vivienda-retiro/41-13.webp",
       "assets/proyectos/reforma-vivienda-retiro/41-14.webp",
-      "assets/proyectos/reforma-vivienda-retiro/41-15.jpg",
-      "assets/proyectos/reforma-vivienda-retiro/41-16.jpg",
-      "assets/proyectos/reforma-vivienda-retiro/41-17.jpg",
-      "assets/proyectos/reforma-vivienda-retiro/41-18.jpg",
-      "assets/proyectos/reforma-vivienda-retiro/41-19.jpg"
+      "assets/proyectos/reforma-vivienda-retiro/41-15.webp",
+      "assets/proyectos/reforma-vivienda-retiro/41-16.webp",
+      "assets/proyectos/reforma-vivienda-retiro/41-17.webp",
+      "assets/proyectos/reforma-vivienda-retiro/41-18.webp",
+      "assets/proyectos/reforma-vivienda-retiro/41-19.webp"
     ]
   },
 
@@ -533,9 +533,9 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/reforma-vivienda-soto-de-la-moraleja/43-03.webp",
       "assets/proyectos/reforma-vivienda-soto-de-la-moraleja/43-04.webp",
       "assets/proyectos/reforma-vivienda-soto-de-la-moraleja/43-05.webp",
-      "assets/proyectos/reforma-vivienda-soto-de-la-moraleja/soto-moraleja-1-ancodarq.jpg",
-      "assets/proyectos/reforma-vivienda-soto-de-la-moraleja/soto-moraleja-4-ancodarq.jpg",
-      "assets/proyectos/reforma-vivienda-soto-de-la-moraleja/soto-moraleja-5-ancodarq.jpg",
+      "assets/proyectos/reforma-vivienda-soto-de-la-moraleja/soto-moraleja-1-ancodarq.webp",
+      "assets/proyectos/reforma-vivienda-soto-de-la-moraleja/soto-moraleja-4-ancodarq.webp",
+      "assets/proyectos/reforma-vivienda-soto-de-la-moraleja/soto-moraleja-5-ancodarq.webp",
       "assets/proyectos/reforma-vivienda-soto-de-la-moraleja/soto-moraleja-7-ancodarq-web.webp"
     ]
   },
@@ -549,11 +549,11 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     description: "",
     studioClient: "",
     gallery: [
-      "assets/proyectos/rehabilitacion-mercado-maravillas/44-02.jpg",
-      "assets/proyectos/rehabilitacion-mercado-maravillas/44-03.jpg",
-      "assets/proyectos/rehabilitacion-mercado-maravillas/44-04.jpg",
-      "assets/proyectos/rehabilitacion-mercado-maravillas/44-06.jpg",
-      "assets/proyectos/rehabilitacion-mercado-maravillas/44-07.jpg"
+      "assets/proyectos/rehabilitacion-mercado-maravillas/44-02.webp",
+      "assets/proyectos/rehabilitacion-mercado-maravillas/44-03.webp",
+      "assets/proyectos/rehabilitacion-mercado-maravillas/44-04.webp",
+      "assets/proyectos/rehabilitacion-mercado-maravillas/44-06.webp",
+      "assets/proyectos/rehabilitacion-mercado-maravillas/44-07.webp"
     ]
   },
   {
@@ -604,13 +604,13 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     coverImage: "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/4200-portada-web.webp",
     description: "",
     gallery: [
-      "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/42-01.jpg",
-      "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/42-02.jpg",
-      "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/42-03.jpg",
-      "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/42-05.jpg",
-      "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/42-06.jpg",
-      "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/42-07.jpg",
-      "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/42-09.jpg",
+      "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/42-01.webp",
+      "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/42-02.webp",
+      "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/42-03.webp",
+      "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/42-05.webp",
+      "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/42-06.webp",
+      "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/42-07.webp",
+      "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/42-09.webp",
       "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/42-10.webp",
       "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/42-11.webp",
       "assets/proyectos/en-ejecucion-reforma-vivienda-pio-xii/42-14.webp",
@@ -638,9 +638,9 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     description: "",
     gallery: [
       "assets/proyectos/reforma-vivienda-unifamiliar-montealina/whatsapp-image-2026-11-12-at-15-08-53.webp",
-      "assets/proyectos/reforma-vivienda-unifamiliar-montealina/cocina-nicho-cafe.png",
-      "assets/proyectos/reforma-vivienda-unifamiliar-montealina/cocina-isla-madera.png",
-      "assets/proyectos/reforma-vivienda-unifamiliar-montealina/bano-azulejos-terracota.png"
+      "assets/proyectos/reforma-vivienda-unifamiliar-montealina/cocina-nicho-cafe.webp",
+      "assets/proyectos/reforma-vivienda-unifamiliar-montealina/cocina-isla-madera.webp",
+      "assets/proyectos/reforma-vivienda-unifamiliar-montealina/bano-azulejos-terracota.webp"
     ]
   },
   {
@@ -690,7 +690,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/en-ejecucion-reforma-edificio-chamberi/54-04.jpeg",
       "assets/proyectos/en-ejecucion-reforma-edificio-chamberi/54-05.jpeg",
       "assets/proyectos/en-ejecucion-reforma-edificio-chamberi/54-06.jpeg",
-      "assets/proyectos/en-ejecucion-reforma-edificio-chamberi/54-07.jpeg"
+      "assets/proyectos/en-ejecucion-reforma-edificio-chamberi/54-07.webp"
     ]
   },
   {
@@ -720,12 +720,12 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     studioClient: "Estudio Belén Ferrándiz",
     coverImage: "assets/proyectos/reforma-vivienda-santa-maria/dwcx8512-corregida-web.webp",
     gallery: [
-      "assets/proyectos/reforma-vivienda-santa-maria/img-3921-sin-cable.jpg",
-      "assets/proyectos/reforma-vivienda-santa-maria/img-3926-corregida.jpg",
-      "assets/proyectos/reforma-vivienda-santa-maria/img-3938-corregida.jpg",
-      "assets/proyectos/reforma-vivienda-santa-maria/img-3942.jpg",
-      "assets/proyectos/reforma-vivienda-santa-maria/img-3967.jpg",
-      "assets/proyectos/reforma-vivienda-santa-maria/puerto-santa-maria-1-ancodarq-corregida.jpg"
+      "assets/proyectos/reforma-vivienda-santa-maria/img-3921-sin-cable.webp",
+      "assets/proyectos/reforma-vivienda-santa-maria/img-3926-corregida.webp",
+      "assets/proyectos/reforma-vivienda-santa-maria/img-3938-corregida.webp",
+      "assets/proyectos/reforma-vivienda-santa-maria/img-3942.webp",
+      "assets/proyectos/reforma-vivienda-santa-maria/img-3967.webp",
+      "assets/proyectos/reforma-vivienda-santa-maria/puerto-santa-maria-1-ancodarq-corregida.webp"
     ]
   },
   {
@@ -741,11 +741,11 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     surface: "Aproximadamente 120 m²",
     gallery: [
       "assets/proyectos/reforma-chamartin-02/60-02-web.webp",
-      "assets/proyectos/reforma-chamartin-02/60-03.jpg",
-      "assets/proyectos/reforma-chamartin-02/60-04.jpg",
-      "assets/proyectos/reforma-chamartin-02/60-05.jpg",
-      "assets/proyectos/reforma-chamartin-02/60-06.jpg",
-      "assets/proyectos/reforma-chamartin-02/60-07.jpg"
+      "assets/proyectos/reforma-chamartin-02/60-03.webp",
+      "assets/proyectos/reforma-chamartin-02/60-04.webp",
+      "assets/proyectos/reforma-chamartin-02/60-05.webp",
+      "assets/proyectos/reforma-chamartin-02/60-06.webp",
+      "assets/proyectos/reforma-chamartin-02/60-07.webp"
     ]
   },
   {
@@ -757,15 +757,15 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     description: "",
     coverImage: "assets/proyectos/reforma-vivienda-centro/43-portada-web.webp",
     gallery: [
-      "assets/proyectos/reforma-vivienda-centro/43-02.jpg",
-      "assets/proyectos/reforma-vivienda-centro/43-03.jpg",
-      "assets/proyectos/reforma-vivienda-centro/43-04.jpg",
-      "assets/proyectos/reforma-vivienda-centro/43-01.jpg",
-      "assets/proyectos/reforma-vivienda-centro/43-05.jpg",
-      "assets/proyectos/reforma-vivienda-centro/43-06.jpg",
-      "assets/proyectos/reforma-vivienda-centro/43-07.jpg",
-      "assets/proyectos/reforma-vivienda-centro/43-08.jpg",
-      "assets/proyectos/reforma-vivienda-centro/43-09.jpg"
+      "assets/proyectos/reforma-vivienda-centro/43-02.webp",
+      "assets/proyectos/reforma-vivienda-centro/43-03.webp",
+      "assets/proyectos/reforma-vivienda-centro/43-04.webp",
+      "assets/proyectos/reforma-vivienda-centro/43-01.webp",
+      "assets/proyectos/reforma-vivienda-centro/43-05.webp",
+      "assets/proyectos/reforma-vivienda-centro/43-06.webp",
+      "assets/proyectos/reforma-vivienda-centro/43-07.webp",
+      "assets/proyectos/reforma-vivienda-centro/43-08.webp",
+      "assets/proyectos/reforma-vivienda-centro/43-09.webp"
     ]
   },
   {
@@ -778,11 +778,11 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     photosFolder: "assets/proyectos/gourmet-la-pedrera",
     coverImage: "assets/proyectos/gourmet-la-pedrera/gourmet-la-pedrera-1-ancodarq-web.webp",
     gallery: [
-      "assets/proyectos/gourmet-la-pedrera/gourmet-la-pedrera-2-ancodarq.png",
-      "assets/proyectos/gourmet-la-pedrera/gourmet-la-pedrera-3-ancodarq.jpg",
-      "assets/proyectos/gourmet-la-pedrera/gourmet-la-pedrera-4-ancodarq.png",
-      "assets/proyectos/gourmet-la-pedrera/gourmet-la-pedrera-5-ancodarq.png",
-      "assets/proyectos/gourmet-la-pedrera/gourmet-la-pedrera-6-ancodarq.jpg"
+      "assets/proyectos/gourmet-la-pedrera/gourmet-la-pedrera-2-ancodarq.webp",
+      "assets/proyectos/gourmet-la-pedrera/gourmet-la-pedrera-3-ancodarq.webp",
+      "assets/proyectos/gourmet-la-pedrera/gourmet-la-pedrera-4-ancodarq.webp",
+      "assets/proyectos/gourmet-la-pedrera/gourmet-la-pedrera-5-ancodarq.webp",
+      "assets/proyectos/gourmet-la-pedrera/gourmet-la-pedrera-6-ancodarq.webp"
     ]
   },
   {
@@ -791,17 +791,17 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     categories: [],
     coverImage: "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-9018-2-web.webp",
     gallery: [
-      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-8909-2.jpg",
+      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-8909-2.webp",
       "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-8913-web.webp",
-      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-8925-2.jpg",
-      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-8929-2.jpg",
-      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-8946.jpg",
+      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-8925-2.webp",
+      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-8929-2.webp",
+      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-8946.webp",
       "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-8950-web.webp",
-      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-8967-2.jpg",
-      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-8974-2.jpg",
-      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-8977-2.jpg",
-      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-9009-2.jpg",
-      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-9027.jpg"
+      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-8967-2.webp",
+      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-8974-2.webp",
+      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-8977-2.webp",
+      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-9009-2.webp",
+      "assets/proyectos/rehabilitacion-residencia-chamartin/dsc-9027.webp"
     ]
   },
   {
@@ -810,14 +810,14 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "REFORMAS",
     coverImage: "assets/proyectos/reforma-edificio-salamanca/00-portada-web.webp",
     gallery: [
-      "assets/proyectos/reforma-edificio-salamanca/20190329-152449.jpg",
-      "assets/proyectos/reforma-edificio-salamanca/20190405-083941.jpg",
-      "assets/proyectos/reforma-edificio-salamanca/20190405-083959.jpg",
-      "assets/proyectos/reforma-edificio-salamanca/20190427-100944.jpg",
-      "assets/proyectos/reforma-edificio-salamanca/20190427-101004.jpg",
-      "assets/proyectos/reforma-edificio-salamanca/img-0512.jpg",
-      "assets/proyectos/reforma-edificio-salamanca/img-0518.jpg",
-      "assets/proyectos/reforma-edificio-salamanca/img-0524.jpg"
+      "assets/proyectos/reforma-edificio-salamanca/20190329-152449.webp",
+      "assets/proyectos/reforma-edificio-salamanca/20190405-083941.webp",
+      "assets/proyectos/reforma-edificio-salamanca/20190405-083959.webp",
+      "assets/proyectos/reforma-edificio-salamanca/20190427-100944.webp",
+      "assets/proyectos/reforma-edificio-salamanca/20190427-101004.webp",
+      "assets/proyectos/reforma-edificio-salamanca/img-0512.webp",
+      "assets/proyectos/reforma-edificio-salamanca/img-0518.webp",
+      "assets/proyectos/reforma-edificio-salamanca/img-0524.webp"
     ]
   },
   {
@@ -846,10 +846,10 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     uncroppedCardImage: "assets/proyectos/rehabilitacion-fachadas-castellana-42/59-07-web.webp",
     description: "Rehabilitación y consolidación de fachadas en edificio de oficinas comprendiendo la eliminación de los aplacados en mal estado y la totalidad de los anclajes de las fachadas con nuevos anclajes mecánicos de acero inoxidable y placa de reparto.",
     gallery: [
-      "assets/proyectos/rehabilitacion-fachadas-castellana-42/59-03.jpg",
-      "assets/proyectos/rehabilitacion-fachadas-castellana-42/59-04.jpg",
-      "assets/proyectos/rehabilitacion-fachadas-castellana-42/59-05.jpg",
-      "assets/proyectos/rehabilitacion-fachadas-castellana-42/59-06.jpg",
+      "assets/proyectos/rehabilitacion-fachadas-castellana-42/59-03.webp",
+      "assets/proyectos/rehabilitacion-fachadas-castellana-42/59-04.webp",
+      "assets/proyectos/rehabilitacion-fachadas-castellana-42/59-05.webp",
+      "assets/proyectos/rehabilitacion-fachadas-castellana-42/59-06.webp",
       "assets/proyectos/rehabilitacion-fachadas-castellana-42/59-07-web.webp"
     ]
   },
@@ -868,10 +868,10 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Madrid",
     coverImage: "assets/proyectos/oficinas-chamberi/00-portada-web.webp",
     gallery: [
-      "assets/proyectos/oficinas-chamberi/img-4702.jpg",
-      "assets/proyectos/oficinas-chamberi/img-4706.jpg",
-      "assets/proyectos/oficinas-chamberi/img-4707.jpg",
-      "assets/proyectos/oficinas-chamberi/img-4712.jpg",
+      "assets/proyectos/oficinas-chamberi/img-4702.webp",
+      "assets/proyectos/oficinas-chamberi/img-4706.webp",
+      "assets/proyectos/oficinas-chamberi/img-4707.webp",
+      "assets/proyectos/oficinas-chamberi/img-4712.webp",
       "assets/proyectos/oficinas-chamberi/img-4713-web.webp",
       "assets/proyectos/oficinas-chamberi/img-4714-web.webp"
     ]
@@ -883,13 +883,13 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Parla, Madrid",
     coverImage: "assets/proyectos/vivienda-unifamiliar-parla/00-portada-web.webp",
     gallery: [
-      "assets/proyectos/vivienda-unifamiliar-parla/img-1983.jpg",
-      "assets/proyectos/vivienda-unifamiliar-parla/img-1984.jpg",
+      "assets/proyectos/vivienda-unifamiliar-parla/img-1983.webp",
+      "assets/proyectos/vivienda-unifamiliar-parla/img-1984.webp",
       "assets/proyectos/vivienda-unifamiliar-parla/img-1986-web.webp",
-      "assets/proyectos/vivienda-unifamiliar-parla/img-1989.jpg",
-      "assets/proyectos/vivienda-unifamiliar-parla/img-1992.jpg",
-      "assets/proyectos/vivienda-unifamiliar-parla/img-1994.jpg",
-      "assets/proyectos/vivienda-unifamiliar-parla/img-1999.jpg",
+      "assets/proyectos/vivienda-unifamiliar-parla/img-1989.webp",
+      "assets/proyectos/vivienda-unifamiliar-parla/img-1992.webp",
+      "assets/proyectos/vivienda-unifamiliar-parla/img-1994.webp",
+      "assets/proyectos/vivienda-unifamiliar-parla/img-1999.webp",
       "assets/proyectos/vivienda-unifamiliar-parla/img-2004-web.webp"
     ]
   },
@@ -913,12 +913,12 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Madrid",
     coverImage: "assets/proyectos/restaurante-makkila/img-7497-web.webp",
     gallery: [
-      "assets/proyectos/restaurante-makkila/img-7491.jpg",
-      "assets/proyectos/restaurante-makkila/img-7493.jpg",
-      "assets/proyectos/restaurante-makkila/img-7494.jpg",
-      "assets/proyectos/restaurante-makkila/img-7498.jpg",
-      "assets/proyectos/restaurante-makkila/img-7502.jpg",
-      "assets/proyectos/restaurante-makkila/img-7503.jpg"
+      "assets/proyectos/restaurante-makkila/img-7491.webp",
+      "assets/proyectos/restaurante-makkila/img-7493.webp",
+      "assets/proyectos/restaurante-makkila/img-7494.webp",
+      "assets/proyectos/restaurante-makkila/img-7498.webp",
+      "assets/proyectos/restaurante-makkila/img-7502.webp",
+      "assets/proyectos/restaurante-makkila/img-7503.webp"
     ]
   },
   {
@@ -942,10 +942,10 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Madrid",
     coverImage: "assets/proyectos/reforma-vivienda-salamanca-05/img-9014-web.webp",
     gallery: [
-      "assets/proyectos/reforma-vivienda-salamanca-05/img-9004.jpg",
+      "assets/proyectos/reforma-vivienda-salamanca-05/img-9004.webp",
       "assets/proyectos/reforma-vivienda-salamanca-05/img-9008-web.webp",
       "assets/proyectos/reforma-vivienda-salamanca-05/img-9011-web.webp",
-      "assets/proyectos/reforma-vivienda-salamanca-05/img-9016.jpg",
+      "assets/proyectos/reforma-vivienda-salamanca-05/img-9016.webp",
       "assets/proyectos/reforma-vivienda-salamanca-05/img-9018-web.webp",
       "assets/proyectos/reforma-vivienda-salamanca-05/img-9022-web.webp",
       "assets/proyectos/reforma-vivienda-salamanca-05/img-9027-web.webp",
@@ -960,11 +960,11 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Madrid",
     coverImage: "assets/proyectos/iglesia-san-marcos/iglesia-san-marcos-1-ancodarq-web.webp",
     gallery: [
-      "assets/proyectos/iglesia-san-marcos/iglesia-san-marcos-2-ancodarq.jpg",
-      "assets/proyectos/iglesia-san-marcos/iglesia-san-marcos-3-ancodarq.jpg",
-      "assets/proyectos/iglesia-san-marcos/iglesia-san-marcos-4-ancodarq.jpg",
-      "assets/proyectos/iglesia-san-marcos/iglesia-san-marcos-5-ancodarq.jpg",
-      "assets/proyectos/iglesia-san-marcos/iglesia-san-marcos-6-ancodarq.jpg"
+      "assets/proyectos/iglesia-san-marcos/iglesia-san-marcos-2-ancodarq.webp",
+      "assets/proyectos/iglesia-san-marcos/iglesia-san-marcos-3-ancodarq.webp",
+      "assets/proyectos/iglesia-san-marcos/iglesia-san-marcos-4-ancodarq.webp",
+      "assets/proyectos/iglesia-san-marcos/iglesia-san-marcos-5-ancodarq.webp",
+      "assets/proyectos/iglesia-san-marcos/iglesia-san-marcos-6-ancodarq.webp"
     ]
   },
   {
@@ -974,12 +974,12 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     description: "Restauración de fachadas, ornamentos y elementos decorativos, balaustradas, portadas, guardapolvos, carpinterías de madera y cubiertas.",
     coverImage: "assets/proyectos/museo-cerralbo/museo-cerralbo-1-ancodarq-web.webp",
     gallery: [
-      "assets/proyectos/museo-cerralbo/museo-cerralbo-2-ancodarq.jpg",
-      "assets/proyectos/museo-cerralbo/museo-cerralbo-3-ancodarq.jpg",
-      "assets/proyectos/museo-cerralbo/museo-cerralbo-4-ancodarq.jpg",
-      "assets/proyectos/museo-cerralbo/museo-cerralbo-5-ancodarq.jpg",
-      "assets/proyectos/museo-cerralbo/museo-cerralbo-6-ancodarq.jpg",
-      "assets/proyectos/museo-cerralbo/museo-cerralbo-7-ancodarq.jpg"
+      "assets/proyectos/museo-cerralbo/museo-cerralbo-2-ancodarq.webp",
+      "assets/proyectos/museo-cerralbo/museo-cerralbo-3-ancodarq.webp",
+      "assets/proyectos/museo-cerralbo/museo-cerralbo-4-ancodarq.webp",
+      "assets/proyectos/museo-cerralbo/museo-cerralbo-5-ancodarq.webp",
+      "assets/proyectos/museo-cerralbo/museo-cerralbo-6-ancodarq.webp",
+      "assets/proyectos/museo-cerralbo/museo-cerralbo-7-ancodarq.webp"
     ]
   },
   {
@@ -990,11 +990,11 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     description: "Rehabilitación integral de las cubiertas planas del patio central con renovación de la evacuación de pluviales mediante canalones y bajantes de cobre. Restauración de cornisas e impostas mediante reconstrucción volumétrica y moldeado de las mismas.",
     coverImage: "assets/proyectos/museo-america/museo-america-1-ancodarq-web.webp",
     gallery: [
-      "assets/proyectos/museo-america/museo-america-2-ancodarq.jpg",
-      "assets/proyectos/museo-america/museo-america-3-ancodarq.jpg",
-      "assets/proyectos/museo-america/museo-america-5-ancodarq.jpg",
-      "assets/proyectos/museo-america/museo-america-6-ancodarq.jpg",
-      "assets/proyectos/museo-america/museo-america-7-ancodarq.jpg"
+      "assets/proyectos/museo-america/museo-america-2-ancodarq.webp",
+      "assets/proyectos/museo-america/museo-america-3-ancodarq.webp",
+      "assets/proyectos/museo-america/museo-america-5-ancodarq.webp",
+      "assets/proyectos/museo-america/museo-america-6-ancodarq.webp",
+      "assets/proyectos/museo-america/museo-america-7-ancodarq.webp"
     ]
   },
   {
@@ -1004,11 +1004,11 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Madrid",
     coverImage: "assets/proyectos/archivo-historico-nacional/img-1184-web.webp",
     gallery: [
-      "assets/proyectos/archivo-historico-nacional/dscn2503.jpg",
-      "assets/proyectos/archivo-historico-nacional/img-0106.jpg",
-      "assets/proyectos/archivo-historico-nacional/img-0108.jpg",
-      "assets/proyectos/archivo-historico-nacional/img-0297.jpg",
-      "assets/proyectos/archivo-historico-nacional/img-0302.jpg"
+      "assets/proyectos/archivo-historico-nacional/dscn2503.webp",
+      "assets/proyectos/archivo-historico-nacional/img-0106.webp",
+      "assets/proyectos/archivo-historico-nacional/img-0108.webp",
+      "assets/proyectos/archivo-historico-nacional/img-0297.webp",
+      "assets/proyectos/archivo-historico-nacional/img-0302.webp"
     ]
   },
   {
@@ -1018,12 +1018,12 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Segovia",
     coverImage: "assets/proyectos/archivo-historico-de-segovia/00-portada-web.webp",
     gallery: [
-      "assets/proyectos/archivo-historico-de-segovia/dscn2798.jpg",
-      "assets/proyectos/archivo-historico-de-segovia/dscn2834.jpg",
-      "assets/proyectos/archivo-historico-de-segovia/dscn2850.jpg",
-      "assets/proyectos/archivo-historico-de-segovia/dscn2878.jpg",
-      "assets/proyectos/archivo-historico-de-segovia/dscn2981.jpg",
-      "assets/proyectos/archivo-historico-de-segovia/dscn2995.jpg"
+      "assets/proyectos/archivo-historico-de-segovia/dscn2798.webp",
+      "assets/proyectos/archivo-historico-de-segovia/dscn2834.webp",
+      "assets/proyectos/archivo-historico-de-segovia/dscn2850.webp",
+      "assets/proyectos/archivo-historico-de-segovia/dscn2878.webp",
+      "assets/proyectos/archivo-historico-de-segovia/dscn2981.webp",
+      "assets/proyectos/archivo-historico-de-segovia/dscn2995.webp"
     ]
   },
   {
@@ -1033,11 +1033,11 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Logroño, La Rioja",
     coverImage: "assets/proyectos/biblioteca-publica-del-estado/biblioteca-publica-estado-1-ancodarq-web.webp",
     gallery: [
-      "assets/proyectos/biblioteca-publica-del-estado/biblioteca-publica-estado-2-ancodarq.jpg",
-      "assets/proyectos/biblioteca-publica-del-estado/biblioteca-publica-estado-3-ancodarq.jpg",
-      "assets/proyectos/biblioteca-publica-del-estado/biblioteca-publica-estado-4-ancodarq.jpg",
-      "assets/proyectos/biblioteca-publica-del-estado/biblioteca-publica-estado-5-ancodarq.jpg",
-      "assets/proyectos/biblioteca-publica-del-estado/biblioteca-publica-estado-6-ancodarq.jpg"
+      "assets/proyectos/biblioteca-publica-del-estado/biblioteca-publica-estado-2-ancodarq.webp",
+      "assets/proyectos/biblioteca-publica-del-estado/biblioteca-publica-estado-3-ancodarq.webp",
+      "assets/proyectos/biblioteca-publica-del-estado/biblioteca-publica-estado-4-ancodarq.webp",
+      "assets/proyectos/biblioteca-publica-del-estado/biblioteca-publica-estado-5-ancodarq.webp",
+      "assets/proyectos/biblioteca-publica-del-estado/biblioteca-publica-estado-6-ancodarq.webp"
     ]
   },
   {
@@ -1047,17 +1047,17 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Madrid",
     coverImage: "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/00-portada-web.webp",
     gallery: [
-      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/01.jpg",
-      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/02.jpg",
-      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/03.jpg",
-      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/04.jpg",
-      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/05.jpg",
-      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/06.jpg",
-      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/07.JPG",
-      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/08.JPG",
-      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/09.JPG",
-      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/10.JPG",
-      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/11.JPG"
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/01.webp",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/02.webp",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/03.webp",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/04.webp",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/05.webp",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/06.webp",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/07.webp",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/08.webp",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/09.webp",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/10.webp",
+      "assets/proyectos/rehabilitacion-estructural-edificio-san-bernardino/11.webp"
     ]
   },
   {
@@ -1066,10 +1066,10 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     categories: ["OBRA PÚBLICA", "OBRAS VARIAS"],
     coverImage: "assets/proyectos/plaza-calle-orense/plaza-calle-orense-1-ancodarq.jpg",
     gallery: [
-      "assets/proyectos/plaza-calle-orense/plaza-calle-orense-2-ancodarq.jpg",
-      "assets/proyectos/plaza-calle-orense/plaza-calle-orense-3-ancodarq.jpg",
-      "assets/proyectos/plaza-calle-orense/plaza-calle-orense-4-ancodarq.jpg",
-      "assets/proyectos/plaza-calle-orense/plaza-calle-orense-5-ancodarq.jpg"
+      "assets/proyectos/plaza-calle-orense/plaza-calle-orense-2-ancodarq.webp",
+      "assets/proyectos/plaza-calle-orense/plaza-calle-orense-3-ancodarq.webp",
+      "assets/proyectos/plaza-calle-orense/plaza-calle-orense-4-ancodarq.webp",
+      "assets/proyectos/plaza-calle-orense/plaza-calle-orense-5-ancodarq.webp"
     ]
   },
   {
@@ -1079,13 +1079,13 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     coverImage: "assets/proyectos/restaurante-castellana/castellana-94-03-web.webp",
     gallery: [
       "assets/proyectos/restaurante-castellana/castellana-94-04.jpeg",
-      "assets/proyectos/restaurante-castellana/castellana-94-06.jpeg",
-      "assets/proyectos/restaurante-castellana/castellana-94-07.jpeg",
-      "assets/proyectos/restaurante-castellana/castellana-94-08.jpeg",
-      "assets/proyectos/restaurante-castellana/castellana-94-09.jpeg",
+      "assets/proyectos/restaurante-castellana/castellana-94-06.webp",
+      "assets/proyectos/restaurante-castellana/castellana-94-07.webp",
+      "assets/proyectos/restaurante-castellana/castellana-94-08.webp",
+      "assets/proyectos/restaurante-castellana/castellana-94-09.webp",
       "assets/proyectos/restaurante-castellana/castellana-94-10.jpeg",
-      "assets/proyectos/restaurante-castellana/castellana-94-13.jpeg",
-      "assets/proyectos/restaurante-castellana/castellana-94-15.jpeg"
+      "assets/proyectos/restaurante-castellana/castellana-94-13.webp",
+      "assets/proyectos/restaurante-castellana/castellana-94-15.webp"
     ]
   },
   {
@@ -1114,7 +1114,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     gallery: [
       "assets/proyectos/en-ejecucion-reforma-vivienda-chamartin-02/01.jpeg",
       "assets/proyectos/en-ejecucion-reforma-vivienda-chamartin-02/02.jpeg",
-      "assets/proyectos/en-ejecucion-reforma-vivienda-chamartin-02/03.jpeg"
+      "assets/proyectos/en-ejecucion-reforma-vivienda-chamartin-02/03.webp"
     ]
   },
   {
@@ -1128,17 +1128,17 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     slug: "reforma-vivienda-aravaca",
     name: "REFORMA VIVIENDA ARAVACA",
     category: "REFORMAS",
-    coverImage: "assets/proyectos/reforma-vivienda-aravaca/00_PORTADA.JPG",
+    coverImage: "assets/proyectos/reforma-vivienda-aravaca/00_PORTADA.webp",
     gallery: [
-      "assets/proyectos/reforma-vivienda-aravaca/01.JPG",
-      "assets/proyectos/reforma-vivienda-aravaca/02.JPG",
-      "assets/proyectos/reforma-vivienda-aravaca/03.JPG",
-      "assets/proyectos/reforma-vivienda-aravaca/04.JPG",
-      "assets/proyectos/reforma-vivienda-aravaca/05.JPG",
-      "assets/proyectos/reforma-vivienda-aravaca/06.JPG",
-      "assets/proyectos/reforma-vivienda-aravaca/07.JPG",
-      "assets/proyectos/reforma-vivienda-aravaca/08.JPG",
-      "assets/proyectos/reforma-vivienda-aravaca/09.JPG"
+      "assets/proyectos/reforma-vivienda-aravaca/01.webp",
+      "assets/proyectos/reforma-vivienda-aravaca/02.webp",
+      "assets/proyectos/reforma-vivienda-aravaca/03.webp",
+      "assets/proyectos/reforma-vivienda-aravaca/04.webp",
+      "assets/proyectos/reforma-vivienda-aravaca/05.webp",
+      "assets/proyectos/reforma-vivienda-aravaca/06.webp",
+      "assets/proyectos/reforma-vivienda-aravaca/07.webp",
+      "assets/proyectos/reforma-vivienda-aravaca/08.webp",
+      "assets/proyectos/reforma-vivienda-aravaca/09.webp"
     ]
   },
   {
@@ -1148,16 +1148,16 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Pozuelo de Alarcón, Madrid",
     coverImage: "assets/proyectos/vivienda-unifamiliar-pozuelo/00-portada-web.webp",
     gallery: [
-      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0058.jpg",
-      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0074.jpg",
-      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0079.jpg",
-      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0082.jpg",
-      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0095.jpg",
-      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0103.jpg",
-      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0107.jpg",
-      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0115.jpg",
-      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0116.jpg",
-      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0119.jpg"
+      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0058.webp",
+      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0074.webp",
+      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0079.webp",
+      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0082.webp",
+      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0095.webp",
+      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0103.webp",
+      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0107.webp",
+      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0115.webp",
+      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0116.webp",
+      "assets/proyectos/vivienda-unifamiliar-pozuelo/img-0119.webp"
     ]
   },
   {
@@ -1183,14 +1183,14 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     coverImage: "assets/proyectos/quirofanos-leon/00-portada-web.webp",
     gallery: [
       "assets/proyectos/quirofanos-leon/01.jpeg",
-      "assets/proyectos/quirofanos-leon/02.jpeg",
+      "assets/proyectos/quirofanos-leon/02.webp",
       "assets/proyectos/quirofanos-leon/03.jpeg",
-      "assets/proyectos/quirofanos-leon/04.JPG",
-      "assets/proyectos/quirofanos-leon/05.JPG",
-      "assets/proyectos/quirofanos-leon/06.jpeg",
-      "assets/proyectos/quirofanos-leon/07.JPG",
+      "assets/proyectos/quirofanos-leon/04.webp",
+      "assets/proyectos/quirofanos-leon/05.webp",
+      "assets/proyectos/quirofanos-leon/06.webp",
+      "assets/proyectos/quirofanos-leon/07.webp",
       "assets/proyectos/quirofanos-leon/08.jpeg",
-      "assets/proyectos/quirofanos-leon/09.JPG"
+      "assets/proyectos/quirofanos-leon/09.webp"
     ]
   },
   {
@@ -1200,7 +1200,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "La Moraleja, Madrid",
     coverImage: "assets/proyectos/reforma-liceo-europeo-la-moraleja/00_PORTADA.jpg",
     gallery: [
-      "assets/proyectos/reforma-liceo-europeo-la-moraleja/01.jpeg",
+      "assets/proyectos/reforma-liceo-europeo-la-moraleja/01.webp",
       "assets/proyectos/reforma-liceo-europeo-la-moraleja/01_00.jpeg",
       "assets/proyectos/reforma-liceo-europeo-la-moraleja/02.jpeg",
       "assets/proyectos/reforma-liceo-europeo-la-moraleja/03.jpeg",
@@ -1217,12 +1217,12 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Madrid",
     coverImage: "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/00-portada-web.webp",
     gallery: [
-      "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/01.jpg",
-      "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/02.jpg",
-      "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/03.jpg",
-      "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/04.JPG",
-      "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/05.JPG",
-      "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/06.JPG"
+      "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/01.webp",
+      "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/02.webp",
+      "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/03.webp",
+      "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/04.webp",
+      "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/05.webp",
+      "assets/proyectos/rehabilitacion-estructural-edificio-piamonte/06.webp"
     ]
   },
   {
@@ -1239,10 +1239,10 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Madrid",
     coverImage: "assets/proyectos/guadalquivir/00-portada-web.webp",
     gallery: [
-      "assets/proyectos/guadalquivir/img-20250903-091659.jpg",
-      "assets/proyectos/guadalquivir/img-20251001-151812.jpg",
-      "assets/proyectos/guadalquivir/img-20251021-122813.jpg",
-      "assets/proyectos/guadalquivir/img-20251022-121950.jpg"
+      "assets/proyectos/guadalquivir/img-20250903-091659.webp",
+      "assets/proyectos/guadalquivir/img-20251001-151812.webp",
+      "assets/proyectos/guadalquivir/img-20251021-122813.webp",
+      "assets/proyectos/guadalquivir/img-20251022-121950.webp"
     ]
   },
   {
@@ -1278,14 +1278,14 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     name: "CENTROS DE TRANSFORMACIÓN",
     category: "OBRAS EN EJECUCIÓN",
     location: "MADRID",
-    coverImage: "assets/proyectos/en-ejecucion-centros-de-transformacion/00_PORTADA.jpeg",
+    coverImage: "assets/proyectos/en-ejecucion-centros-de-transformacion/00_PORTADA.webp",
     gallery: [
-      "assets/proyectos/en-ejecucion-centros-de-transformacion/01.jpg",
-      "assets/proyectos/en-ejecucion-centros-de-transformacion/02.jpg",
+      "assets/proyectos/en-ejecucion-centros-de-transformacion/01.webp",
+      "assets/proyectos/en-ejecucion-centros-de-transformacion/02.webp",
       "assets/proyectos/en-ejecucion-centros-de-transformacion/03.jpg",
       "assets/proyectos/en-ejecucion-centros-de-transformacion/04.jpg",
       "assets/proyectos/en-ejecucion-centros-de-transformacion/05.jpg",
-      "assets/proyectos/en-ejecucion-centros-de-transformacion/06.jpeg"
+      "assets/proyectos/en-ejecucion-centros-de-transformacion/06.webp"
     ]
   },
   {
@@ -1305,11 +1305,11 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     description: "Rehabilitación integral de naves destinadas a talleres y ejecución de trabajos de urbanización del entorno de la Academia de Policía de Madrid.",
     hideStudio: true,
     gallery: [
-      "assets/proyectos/academia-policia/55-02.jpg",
-      "assets/proyectos/academia-policia/55-04.jpg",
-      "assets/proyectos/academia-policia/55-05.jpg",
-      "assets/proyectos/academia-policia/55-06.jpg",
-      "assets/proyectos/academia-policia/55-07.jpg"
+      "assets/proyectos/academia-policia/55-02.webp",
+      "assets/proyectos/academia-policia/55-04.webp",
+      "assets/proyectos/academia-policia/55-05.webp",
+      "assets/proyectos/academia-policia/55-06.webp",
+      "assets/proyectos/academia-policia/55-07.webp"
     ]
   },
   {
@@ -1322,11 +1322,11 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     coverImage: "assets/proyectos/animalario-algete/56-01-web.webp",
     description: "Ejecución de una edificación de nueva planta destinada a animalario y laboratorio de control de sanidad animal.",
     gallery: [
-      "assets/proyectos/animalario-algete/56-02.jpg",
-      "assets/proyectos/animalario-algete/56-03.jpg",
-      "assets/proyectos/animalario-algete/56-04.jpg",
-      "assets/proyectos/animalario-algete/56-05.jpg",
-      "assets/proyectos/animalario-algete/56-07.jpg"
+      "assets/proyectos/animalario-algete/56-02.webp",
+      "assets/proyectos/animalario-algete/56-03.webp",
+      "assets/proyectos/animalario-algete/56-04.webp",
+      "assets/proyectos/animalario-algete/56-05.webp",
+      "assets/proyectos/animalario-algete/56-07.webp"
     ]
   },
 ];
@@ -1443,21 +1443,20 @@ async function loadOngoingPhotos(project) {
   }
 }
 
-async function checkOngoingPhoto(project, filename) {
+function ongoingPhotoPath(project, filename) {
   if (typeof filename !== "string" || !/^[^/\\?#]+\.(webp|jpe?g|png|avif)$/i.test(filename)) {
     return null;
   }
 
-  return decodeProjectPhoto(`${project.ongoingPhotos}/${encodeURIComponent(filename)}`);
+  return project.ongoingPhotos + "/" + encodeURIComponent(filename);
 }
 
 async function loadOngoingProjectImages(project) {
   const photos = await loadOngoingPhotos(project);
   const gallery = Array.isArray(photos.galeria) ? photos.galeria : [];
-  const images = await Promise.all(
-    [...new Set([photos.portada, ...gallery])].map(filename => checkOngoingPhoto(project, filename))
-  );
-  return images.filter(Boolean);
+  return [...new Set([photos.portada, ...gallery])]
+    .map(filename => ongoingPhotoPath(project, filename))
+    .filter(Boolean);
 }
 
 async function loadProjectPhotos(project) {
@@ -1473,27 +1472,22 @@ async function loadProjectPhotos(project) {
   }
 }
 
-async function decodeProjectPhoto(path) {
-  const image = new Image();
-  image.src = siteUrl(path);
-  try {
-    await image.decode();
-    return path;
-  } catch {
-    return null;
-  }
-}
-
 function isProjectCover(filename) {
   return /^portada(?:\.[^.]+)?$/i.test(filename);
 }
 
-async function findProjectCover(project, files) {
-  for (const name of files.filter(isProjectCover)) {
-    const photo = await decodeProjectPhoto(`${project.photosFolder}/${encodeURIComponent(name)}`);
-    if (photo) return photo;
-  }
-  return null;
+function findProjectCover(project, files) {
+  const filename = files.find(isProjectCover);
+  return filename ? project.photosFolder + "/" + encodeURIComponent(filename) : null;
+}
+
+function projectPhotoPreview(path) {
+  const preview = PROJECT_GALLERY_PREVIEWS[decodeURIComponent(path)];
+  if (preview) return { src: siteUrl(preview), srcset: "" };
+
+  const srcset = photoSrcset(path, false);
+  const src = srcset ? srcset.split(" ")[0] : siteUrl(path);
+  return { src, srcset };
 }
 
 function projectCardImage(project, cover) {
@@ -1735,7 +1729,7 @@ function renderProjectsGallery() {
     if (!project.photosFolder || project.ongoingGallery) return;
     const image = gridCont.children[index].querySelector("img, [data-project-photo]");
     const files = await loadProjectPhotos(project);
-    const cover = await findProjectCover(project, files);
+    const cover = findProjectCover(project, files);
     if (cover && image?.isConnected) {
       if (image.tagName === "IMG") image.src = siteUrl(cover);
       else image.outerHTML = projectCardImage(project, cover);
@@ -1830,7 +1824,7 @@ async function renderProjectDetail() {
   } else if (project.photosFolder) {
     const files = await loadProjectPhotos(project);
     if (project.ongoingGallery) cover = null;
-    const namedCover = project.ongoingGallery ? null : await findProjectCover(project, files);
+    const namedCover = project.ongoingGallery ? null : findProjectCover(project, files);
     if (namedCover && siteUrl(namedCover) !== siteUrl(cover)) {
       if (cover) gallery = [cover, ...gallery];
       cover = namedCover;
@@ -1841,8 +1835,7 @@ async function renderProjectDetail() {
       .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
       .map(name => `${project.photosFolder}/${encodeURIComponent(name)}`);
     const newPaths = [...new Set(additionalPaths)].filter(path => !seen.has(siteUrl(path)));
-    const newPhotos = await Promise.all(newPaths.map(decodeProjectPhoto));
-    gallery = [...gallery, ...newPhotos.filter(Boolean)];
+    gallery = [...gallery, ...newPaths];
   }
 
   currentProjectImages = cover ? [cover, ...gallery] : gallery;
@@ -1883,7 +1876,7 @@ async function renderProjectDetail() {
     ${!showOngoingPhotos && project.ongoingGallery && !currentProjectImages.length ? '<p class="text-sm text-neutral-500">Todavía no hay fotografías de la reforma.</p>' : ''}
     <div class="project-gallery-grid">
       ${currentProjectImages.map((src, index) => {
-        const srcset = photoSrcset(src);
+        const preview = projectPhotoPreview(src);
         return `
         <button
           type="button"
@@ -1892,10 +1885,10 @@ async function renderProjectDetail() {
           aria-label="Abrir imagen ${index + 1} de ${project.name}"
         >
           <img
-            src="${siteUrl(src)}"
-            ${srcset ? `srcset="${srcset}" sizes="(min-width: 1024px) 32vw, (min-width: 768px) 47vw, 94vw"` : ""}
+            src="${preview.src}"
+            ${preview.srcset ? `srcset="${preview.srcset}" sizes="(min-width: 1024px) 32vw, (min-width: 768px) 47vw, 94vw"` : ""}
             alt="${project.name} — imagen ${index + 1}"
-            loading="${index < 3 ? 'eager' : 'lazy'}"
+            loading="${index === 0 ? 'eager' : 'lazy'}"
             decoding="async"
           />
         </button>
@@ -1976,7 +1969,7 @@ function openProjectLightbox(index) {
           onclick="event.stopPropagation(); setProjectLightboxImage(${i})"
           aria-label="Ver imagen ${i + 1}"
         >
-          <img src="${siteUrl(img)}" alt="" loading="lazy" decoding="async" />
+          <img src="${projectPhotoPreview(img).src}" alt="" loading="lazy" decoding="async" />
         </button>
       `).join("")}
     </div>

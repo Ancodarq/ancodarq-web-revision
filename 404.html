@@ -12,5 +12,16 @@
     <h1>Página no encontrada</h1>
     <p><a href="/">Volver a Inicio</a></p>
   </main>
+  <script>
+    const pagesPrefix = location.hostname === "ancodarq.github.io"
+      ? location.pathname.match(/^\/(ancodarq-web-revision|web)(?:\/|$)/)?.[0]
+      : null;
+
+    if (pagesPrefix) {
+      const base = pagesPrefix.endsWith("/") ? pagesPrefix : pagesPrefix + "/";
+      document.querySelector("main a").href = base;
+      document.querySelector('link[rel="icon"]').href = base + "assets/logos/ancodarq-square.png";
+    }
+  </script>
 </body>
 </html>

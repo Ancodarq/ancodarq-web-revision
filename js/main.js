@@ -391,7 +391,7 @@ const RESPONSIVE_PHOTOS = {
   "assets/proyectos/viviendas-en-altura-valmojado/00-portada-web.webp": [640, 1280, 1600],
 };
 
-function photoSrcset(path) {
+function photoSrcset(path, includeOriginal = true) {
   const file = decodeURIComponent(path);
   const widths = RESPONSIVE_PHOTOS[file];
   if (!widths) return "";
@@ -400,7 +400,7 @@ function photoSrcset(path) {
   return widths.map((width, index) => {
     const source = index === widths.length - 1 ? file : `${stem}-${width}w.webp`;
     return `${siteUrl(source)} ${width}w`;
-  }).join(", ");
+  }).slice(0, includeOriginal ? widths.length : -1).join(", ");
 }
 
 function setHeroSource(img, path) {
