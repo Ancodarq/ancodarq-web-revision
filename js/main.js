@@ -462,7 +462,7 @@ function initHero() {
   showHeroImage(0);
 
   const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
-  const touchLayout = window.matchMedia("(max-width: 1100px) and (any-pointer: coarse)");
+  const touchDevice = navigator.maxTouchPoints > 0 || window.matchMedia("(any-pointer: coarse)").matches;
   const frame = img.parentElement;
   let transitioning = false;
   let gesture;
@@ -470,14 +470,13 @@ function initHero() {
   let autoplay;
 
   async function changeHeroImage(direction, manual = false) {
-    if (document.hidden || (!manual && motionPreference.matches)) return;
+    if (document.hidden || (!touchDevice && !manual && motionPreference.matches)) return;
     if (transitioning) {
       if (manual) pendingDirection = direction;
       return;
     }
 
     transitioning = true;
-    const mobile = touchLayout.matches;
     const nextIndex = (currentHeroIdx + direction + HERO_IMAGES.length) % HERO_IMAGES.length;
     const path = HERO_IMAGES[nextIndex];
     const next = img.cloneNode(false);
@@ -486,12 +485,19 @@ function initHero() {
     next.style.objectPosition = HERO_IMAGE_POSITIONS[path.split("/").pop()] || "center center";
     try {
       // No tocar la foto visible ni su encuadre mientras carga la siguiente.
-      if (mobile) {
+      if (touchDevice) {
         next.removeAttribute("srcset");
         next.removeAttribute("src");
         await new Promise((resolve, reject) => {
-          next.onload = resolve;
-          next.onerror = reject;
+          function finish(callback) {
+            clearTimeout(timeout);
+            next.onload = null;
+            next.onerror = null;
+            callback();
+          }
+          const timeout = setTimeout(() => finish(reject), 8000);
+          next.onload = () => finish(resolve);
+          next.onerror = () => finish(reject);
           setHeroSource(next, path);
         });
       } else {
@@ -499,11 +505,18 @@ function initHero() {
         await next.decode();
       }
 
-      if (document.hidden || (!manual && motionPreference.matches)) return;
+      if (document.hidden || (!touchDevice && !manual && motionPreference.matches)) return;
       const animate = !motionPreference.matches;
       next.style.opacity = animate ? "0" : "1";
       frame.append(next);
-      if (animate) {
+      if (animate && touchDevice) {
+        next.style.transition = "opacity 400ms ease-in-out";
+        // Registrar el estado inicial antes de iniciar el fundido.
+        next.getBoundingClientRect();
+        next.style.opacity = "1";
+        await new Promise(resolve => setTimeout(resolve, 400));
+        next.style.removeProperty("transition");
+      } else if (animate) {
         const fade = next.animate([{ opacity: 0 }, { opacity: 1 }], {
           duration: 400,
           easing: "ease-in-out",
@@ -524,12 +537,10 @@ function initHero() {
       next.remove();
     } finally {
       transitioning = false;
-      if (pendingDirection && touchLayout.matches) {
+      if (pendingDirection) {
         const direction = pendingDirection;
         pendingDirection = 0;
         changeHeroImage(direction, true);
-      } else {
-        pendingDirection = 0;
       }
     }
   }
@@ -542,10 +553,11 @@ function initHero() {
   }
 
   frame.addEventListener("pointerdown", event => {
-    if (!touchLayout.matches || event.pointerType !== "touch") return;
+    if (event.pointerType !== "touch") return;
     gesture = event.isPrimary
       ? { id: event.pointerId, x: event.clientX, y: event.clientY, axis: null }
       : null;
+    if (gesture && event.isTrusted) frame.setPointerCapture(event.pointerId);
   });
 
   frame.addEventListener("pointermove", event => {
@@ -561,7 +573,7 @@ function initHero() {
     gesture = null;
     const dx = event.clientX - x;
     const dy = event.clientY - y;
-    if (!touchLayout.matches || axis === "y" || Math.abs(dx) < 40 ||
+    if (axis === "y" || Math.abs(dx) < 40 ||
         Math.abs(dx) <= Math.abs(dy) * 1.25) return;
     startAutoplay();
     changeHeroImage(dx < 0 ? 1 : -1, true);

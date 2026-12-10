@@ -1621,6 +1621,8 @@ function initProjectCardPreviews() {
     if (touch?.id !== event.pointerId) return;
     trackMovement(event);
     touch.ended = true;
+    // Safari puede omitir el clic de compatibilidad sobre una zona sin enlace.
+    if (!touch.moved && !touch.card) clearPreview();
   }, { passive: true });
 
   document.addEventListener("pointercancel", event => {
@@ -1629,7 +1631,11 @@ function initProjectCardPreviews() {
 
   document.addEventListener("click", event => {
     const card = event.target.closest(selector);
-    const touchClick = event.detail > 0 && (event.pointerType === "touch" || (!event.pointerType && touch));
+    // El clic de compatibilidad puede identificarse como ratón. Un pointerdown
+    // de ratón real ya habrá descartado el contacto táctil anterior.
+    const touchClick = event.pointerType === "touch" ||
+      event.sourceCapabilities?.firesTouchEvents ||
+      (event.detail > 0 && root.classList.contains("project-touch-input"));
     const tap = touch;
     touch = null;
 
